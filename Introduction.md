@@ -1,4 +1,4 @@
-# Introduction
+## About
 
 Fly-Ko is a top-level 2D game framework for Kotlin. Focusing on intuitive API and build within stringent architecture and design principles like Component-Entity-System, Builder/DSL and component indexing for fast access.
 
@@ -15,8 +15,7 @@ Within the current version Fly-Ko uses [libgdx](https://libgdx.badlogicgames.com
 Building and packaging games for desktop (Win, Mac and Linux) is currently supported and other platforms like 
 Android or HTML5 should be possible but is not tested yet.
 
-Key Features 
------------------
+## Key Features 
 
 - Strong backing on Component and Component-Entity-System approach.
 
