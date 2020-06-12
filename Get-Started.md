@@ -1,9 +1,9 @@
 
-### Setup
+## Setup
 
-### Create new Project
+## Create new Project
 
-### Hello World
+## Hello World
 
 ### Whats Next?
 
