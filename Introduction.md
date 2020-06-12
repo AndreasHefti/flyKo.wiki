@@ -43,4 +43,11 @@ Android or HTML5 should be possible but is not tested yet.
 
   Views on Fly-Ko are like windows to separated worlds within the main game window that can be placed at the main game window and render its own (layered) world. And of course views are components and can be build like any other component in Fly-Ko. 
   Under the hood, Views uses OpenGL's FBO (Frame Buffer Object) to render each world-view to a texture and render all this textures to the main game window at the end.
+
+- OpenGL shader support.
+
+- Basic libraries for input, audio, tile-maps, animation, movement, contact/collision, particle, action, state, behavior and many more.
+
+- Extendable by design. Easily add and integrate third party libraries for physics or other needs within your game.
+
   
